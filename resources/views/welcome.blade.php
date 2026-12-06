@@ -95,6 +95,8 @@ $ cd my-app && composer run dev
             </section>
 
             <x-oc::block.faq>
+                <x-slot:eyebrow>{{ __('FAQ') }}</x-slot:eyebrow>
+                <x-slot:title>{{ __('Frequently asked questions') }}</x-slot:title>
                 <x-slot:lead>{{ __('Short answers to what people ask first.') }}</x-slot:lead>
                 <x-slot:more>{{ __('More questions?') }} <a class="oc-link-arrow" href="https://omniacss.eu/docs/" target="_blank" rel="noopener noreferrer">{{ __('Read the docs') }}</a></x-slot:more>
                 <details class="oc-accordion-item" name="oc-faq" open>

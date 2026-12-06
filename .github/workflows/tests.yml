@@ -9,6 +9,11 @@ on:
 permissions:
   contents: read
 
+# One run per branch / pull request: a newer push cancels the run that is still going.
+concurrency:
+  group: livewire-kit-tests-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   ci:
     runs-on: ubuntu-latest
