@@ -28,7 +28,7 @@
                 <div class="oc-container oc-split">
                     <div>
                         <p class="oc-eyebrow">Laravel {{ app()->version() }} · Livewire · OmniaUI</p>
-                        <h1 class="oc-display">{{ __('Your app starts') }} <span class="oc-text-gradient">{{ __('here') }}</span>.</h1>
+                        <h1 class="oc-display">{{ __('Your app starts here.') }}</h1>
                         <p class="oc-lead">{{ __('Sign-in, two-factor, passkeys and settings are ready. Every screen is built with OmniaCSS utilities and OmniaUI components: no Tailwind, and only the CSS your views use.') }}</p>
                         <div class="flex flex-wrap gap-1 mt-2">
                             <x-oc::button :href="$start" size="lg">{{ __('Get started') }}</x-oc::button>
@@ -36,11 +36,8 @@
                         </div>
                     </div>
                     <div class="app-welcome-code">
-                        <span class="oc-icon-tile oc-icon-tile--float oc-accent--green" aria-hidden="true"><x-icon name="mdi:shield-check-outline" /></span>
-                        <span class="oc-icon-tile oc-icon-tile--float oc-accent--violet" aria-hidden="true"><x-icon name="mdi:fingerprint" /></span>
-                        <span class="oc-icon-tile oc-icon-tile--float oc-accent--orange" aria-hidden="true"><x-icon name="mdi:palette-outline" /></span>
                         <div class="oc-code-window">
-                            <div class="oc-code-window__bar"><i></i><i></i><i></i><span class="oc-code-window__title">terminal</span></div>
+                            <div class="oc-code-window__bar"><span class="oc-code-window__title">terminal</span></div>
 <pre class="oc-code-window__body">$ laravel new my-app \
     --using=birdycom/omniaui-livewire-starter-kit
 $ cd my-app && composer run dev
@@ -66,15 +63,14 @@ $ cd my-app && composer run dev
                 <x-slot:title>{{ __('Everything a new app needs') }}</x-slot:title>
                 <x-slot:text>{{ __('The boring parts are done, tested and styled, so you can start on what makes your app different.') }}</x-slot:text>
                 @foreach ([
-                    ['mdi:account-lock-outline', __('Authentication'), __('Log in, register, forgot and reset password, e-mail verification.')],
-                    ['mdi:shield-check-outline', __('Two-factor'), __('Authenticator apps with QR code setup and recovery codes.')],
-                    ['mdi:fingerprint', __('Passkeys'), __('Sign in with Face ID, Touch ID or a security key.')],
-                    ['mdi:cog-outline', __('Settings'), __('Profile, password, appearance and account deletion.')],
-                    ['mdi:theme-light-dark', __('Light and dark'), __('Follows the system, or the choice saved in the settings.')],
-                    ['material-symbols:interests-outline', __('Webicons'), __('MDI, Material Symbols, flags, spinners and more: only the icons you use are bundled.')],
-                ] as [$icon, $title, $text])
+                    [__('Authentication'), __('Log in, register, forgot and reset password, e-mail verification.')],
+                    [__('Two-factor'), __('Authenticator apps with QR code setup and recovery codes.')],
+                    [__('Passkeys'), __('Sign in with Face ID, Touch ID or a security key.')],
+                    [__('Settings'), __('Profile, password, appearance and account deletion.')],
+                    [__('Light and dark'), __('Follows the system, or the choice saved in the settings.')],
+                    [__('Webicons'), __('MDI, Material Symbols, flags, spinners and more: only the icons you use are bundled.')],
+                ] as [$title, $text])
                     <div class="oc-block-feature-card">
-                        <div class="oc-block-feature-icon"><x-icon :name="$icon" /></div>
                         <h3>{{ $title }}</h3>
                         <p>{{ $text }}</p>
                     </div>
@@ -84,7 +80,7 @@ $ cd my-app && composer run dev
             <section class="oc-section-pad oc-section-pad--tight">
                 <div class="oc-container">
                     <p class="oc-eyebrow">{{ __('Make it yours') }}</p>
-                    <h2 class="oc-display oc-display--md">{{ __('From install to') }} <span class="oc-text-gradient">{{ __('launch') }}</span>.</h2>
+                    <h2 class="oc-display oc-display--md">{{ __('From install to launch.') }}</h2>
                     <ol class="oc-steps">
                         <li><h3>{{ __('Install') }}</h3><p>{{ __('One laravel new command, then composer run dev.') }}</p></li>
                         <li><h3>{{ __('Brand it') }}</h3><p>{{ __('Change colors, radius and font in resources/css/theme.css.') }}</p></li>

@@ -84,7 +84,7 @@
         color: var(--oc-muted-foreground);
     }
     .app-passkey-text { flex: 1; min-inline-size: 0; }
-    .app-qr { display: grid; place-items: center; min-block-size: 12rem; padding: 1rem; border-radius: var(--oc-radius); background: #fff; }
+    .app-qr { display: grid; place-items: center; min-block-size: 12rem; padding: 1rem; border-radius: var(--oc-radius); background: oklch(1 0 0); }
     .app-qr svg { inline-size: 12rem; block-size: 12rem; }
 
     /* Dashboard */
@@ -101,6 +101,12 @@
     .app-welcome-link:hover { border-color: var(--oc-primary); }
     .app-welcome { --oc-container: 72rem; }
     .app-welcome .oc-block-features-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+    .app-welcome .oc-steps, .app-welcome .oc-steps:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); }
+    .app-welcome .oc-steps h3 { padding-inline-end: 2rem; }
+    .app-welcome .oc-steps :is(h3, p) { overflow-wrap: anywhere; }
+    .app-welcome .oc-block-feature-card p { text-wrap: balance; }
+    .app-welcome .oc-steps p { text-wrap: balance; }
+    .app-welcome-code .oc-code-window { min-inline-size: 0; max-inline-size: 100%; }
     .app-welcome .oc-block-feature-icon iconify-icon { inline-size: 1.5rem; block-size: 1.5rem; }
     .app-welcome-code { position: relative; padding: 2rem 1rem; }
     /* A terminal stays dark, also in the light theme: the dark-theme text colors, set directly. */
