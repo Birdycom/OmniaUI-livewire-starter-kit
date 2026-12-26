@@ -41,6 +41,13 @@ Material Design Icons (`mdi:`), MDI Light (`mdi-light:`), Material Symbols (`mat
 Iconify API. Size an icon with classes (`h-1 w-1`), the default is 1.25rem. Find names on
 https://omniaui.eu/ui/webicons.
 
+## HTTPS
+
+With `APP_ENV=production` the kit only runs over HTTPS: `ForceHttps` redirects plain HTTP (except the health check `/up`),
+browsers remember it for a year (`Strict-Transport-Security`), and the session cookie is HTTPS-only. So your server needs a
+certificate before the first visitor. Local development stays on HTTP. Behind a load balancer, also
+[trust it as a proxy](https://laravel.com/docs/requests#configuring-trusted-proxies), so Laravel sees the visitor's real address.
+
 ## AI assistants
 
 The kit is written so assistants can extend it without falling back to Tailwind:
