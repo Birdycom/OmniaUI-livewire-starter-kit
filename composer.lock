@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "90985ebc24b324266dbe7b94317d15ed",
+    "content-hash": "347fa4f2b4d8b6a0d498874a66073983",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -64,16 +64,16 @@
         },
         {
             "name": "birdycom/omniaui-laravel",
-            "version": "v0.19.8",
+            "version": "v0.19.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Birdycom/OmniaUI-Laravel.git",
-                "reference": "007e5e5869cea123785ab109502830ce7ed77744"
+                "reference": "604e766dd192ed8e8f69cc53ff3758f362260f9f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Birdycom/OmniaUI-Laravel/zipball/007e5e5869cea123785ab109502830ce7ed77744",
-                "reference": "007e5e5869cea123785ab109502830ce7ed77744",
+                "url": "https://api.github.com/repos/Birdycom/OmniaUI-Laravel/zipball/604e766dd192ed8e8f69cc53ff3758f362260f9f",
+                "reference": "604e766dd192ed8e8f69cc53ff3758f362260f9f",
                 "shasum": ""
             },
             "require": {
@@ -123,25 +123,25 @@
                 "issues": "https://github.com/Birdycom/OmniaUI/issues",
                 "source": "https://github.com/Birdycom/OmniaUI/tree/main/php-packages/omniaui-laravel"
             },
-            "time": "2026-12-31T05:16:46+00:00",
-            "published-time": "2026-12-31T05:17:31+00:00"
+            "time": "2026-12-31T18:35:00+00:00",
+            "published-time": "2026-12-31T18:49:41+00:00"
         },
         {
             "name": "birdycom/omniaui-livewire",
-            "version": "v0.19.8",
+            "version": "v0.19.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Birdycom/OmniaUI-Livewire.git",
-                "reference": "2ca5917dfd8f443805d2fed579c77ca51aee6d15"
+                "reference": "ec6c1e3487a9f99c9bf8d4916cf1b5fa7f75fd44"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Birdycom/OmniaUI-Livewire/zipball/2ca5917dfd8f443805d2fed579c77ca51aee6d15",
-                "reference": "2ca5917dfd8f443805d2fed579c77ca51aee6d15",
+                "url": "https://api.github.com/repos/Birdycom/OmniaUI-Livewire/zipball/ec6c1e3487a9f99c9bf8d4916cf1b5fa7f75fd44",
+                "reference": "ec6c1e3487a9f99c9bf8d4916cf1b5fa7f75fd44",
                 "shasum": ""
             },
             "require": {
-                "birdycom/omniaui-laravel": "^0.19.8",
+                "birdycom/omniaui-laravel": "^0.19.9",
                 "livewire/livewire": "^3.0|^4.0",
                 "php": "^8.2"
             },
@@ -186,8 +186,8 @@
                 "issues": "https://github.com/Birdycom/OmniaUI/issues",
                 "source": "https://github.com/Birdycom/OmniaUI/tree/main/php-packages/omniaui-livewire"
             },
-            "time": "2026-12-31T05:16:46+00:00",
-            "published-time": "2026-12-31T05:17:25+00:00"
+            "time": "2026-12-31T18:35:00+00:00",
+            "published-time": "2026-12-31T18:49:40+00:00"
         },
         {
             "name": "brick/math",
@@ -4342,16 +4342,16 @@
         },
         {
             "name": "spomky-labs/cbor-php",
-            "version": "3.5.0",
+            "version": "3.5.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Spomky-Labs/cbor-php.git",
-                "reference": "bd9637e9dc31115c1616a419582425864a12e630"
+                "reference": "803cc0592deae69340e0f1834fc60a5b1252ddc0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Spomky-Labs/cbor-php/zipball/bd9637e9dc31115c1616a419582425864a12e630",
-                "reference": "bd9637e9dc31115c1616a419582425864a12e630",
+                "url": "https://api.github.com/repos/Spomky-Labs/cbor-php/zipball/803cc0592deae69340e0f1834fc60a5b1252ddc0",
+                "reference": "803cc0592deae69340e0f1834fc60a5b1252ddc0",
                 "shasum": ""
             },
             "require": {
@@ -4362,7 +4362,6 @@
             },
             "require-dev": {
                 "ext-json": "*",
-                "roave/security-advisories": "dev-latest",
                 "symfony/error-handler": "^6.4|^7.1|^8.0",
                 "symfony/var-dumper": "^6.4|^7.1|^8.0"
             },
@@ -4398,7 +4397,7 @@
             ],
             "support": {
                 "issues": "https://github.com/Spomky-Labs/cbor-php/issues",
-                "source": "https://github.com/Spomky-Labs/cbor-php/tree/3.5.0"
+                "source": "https://github.com/Spomky-Labs/cbor-php/tree/3.5.2"
             },
             "funding": [
                 {
@@ -4410,8 +4409,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-05T22:33:32+00:00",
-            "published-time": "2026-12-05T22:54:43+00:00"
+            "time": "2026-12-31T16:23:27+00:00",
+            "published-time": "2026-12-31T16:27:47+00:00"
         },
         {
             "name": "spomky-labs/pki-framework",
