@@ -7,9 +7,9 @@
         "dev": "vp dev"
     },
     "dependencies": {
-        "@birdycom/omniacss": "^0.19.10",
-        "@birdycom/omniaui": "^0.19.10",
-        "@birdycom/omniaui-blocks": "^0.19.10",
+        "@birdycom/omniacss": "^0.19.11",
+        "@birdycom/omniaui": "^0.19.11",
+        "@birdycom/omniaui-blocks": "^0.19.11",
         "@laravel/passkeys": "^0.2.0",
         "concurrently": "^10.0.3",
         "iconify-icon": "^3.0.4",

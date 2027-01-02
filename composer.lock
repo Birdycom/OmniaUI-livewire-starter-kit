@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1f071907f37ca806e7a86d6c333ada38",
+    "content-hash": "01314984cd51f0858f41f5baf542936e",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -64,16 +64,16 @@
         },
         {
             "name": "birdycom/omniaui-laravel",
-            "version": "v0.19.10",
+            "version": "v0.19.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Birdycom/OmniaUI-Laravel.git",
-                "reference": "f865c333fb9f0afd85e1f782075e55a9c9e09ca6"
+                "reference": "18d96a11ebd0c8c4b592e560ef1b8a39a8a0811e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Birdycom/OmniaUI-Laravel/zipball/f865c333fb9f0afd85e1f782075e55a9c9e09ca6",
-                "reference": "f865c333fb9f0afd85e1f782075e55a9c9e09ca6",
+                "url": "https://api.github.com/repos/Birdycom/OmniaUI-Laravel/zipball/18d96a11ebd0c8c4b592e560ef1b8a39a8a0811e",
+                "reference": "18d96a11ebd0c8c4b592e560ef1b8a39a8a0811e",
                 "shasum": ""
             },
             "require": {
@@ -123,25 +123,25 @@
                 "issues": "https://github.com/Birdycom/OmniaUI/issues",
                 "source": "https://github.com/Birdycom/OmniaUI/tree/main/php-packages/omniaui-laravel"
             },
-            "time": "2027-01-02T01:21:49+00:00",
-            "published-time": "2027-01-02T03:33:11+00:00"
+            "time": "2027-01-02T11:24:34+00:00",
+            "published-time": "2027-01-02T11:43:44+00:00"
         },
         {
             "name": "birdycom/omniaui-livewire",
-            "version": "v0.19.10",
+            "version": "v0.19.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Birdycom/OmniaUI-Livewire.git",
-                "reference": "8de8536862421b03c3d2ad1882465be457f6c03e"
+                "reference": "dc2071347eac654f9c5cd36e859d765f2b657e4b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Birdycom/OmniaUI-Livewire/zipball/8de8536862421b03c3d2ad1882465be457f6c03e",
-                "reference": "8de8536862421b03c3d2ad1882465be457f6c03e",
+                "url": "https://api.github.com/repos/Birdycom/OmniaUI-Livewire/zipball/dc2071347eac654f9c5cd36e859d765f2b657e4b",
+                "reference": "dc2071347eac654f9c5cd36e859d765f2b657e4b",
                 "shasum": ""
             },
             "require": {
-                "birdycom/omniaui-laravel": "^0.19.10",
+                "birdycom/omniaui-laravel": "^0.19.11",
                 "livewire/livewire": "^3.0|^4.0",
                 "php": "^8.2"
             },
@@ -186,8 +186,8 @@
                 "issues": "https://github.com/Birdycom/OmniaUI/issues",
                 "source": "https://github.com/Birdycom/OmniaUI/tree/main/php-packages/omniaui-livewire"
             },
-            "time": "2027-01-02T01:21:49+00:00",
-            "published-time": "2027-01-02T03:33:11+00:00"
+            "time": "2027-01-02T11:24:34+00:00",
+            "published-time": "2027-01-02T11:43:28+00:00"
         },
         {
             "name": "brick/math",
